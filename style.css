@@ -544,7 +544,8 @@ footer .links .col h4 {
   font-size: 1rem;
 }
 
-.command-card-content, .command-card-content * {
+.command-card-content,
+.command-card-content * {
   position: absolute !important;
   width: 1px !important;
   height: 1px !important;
@@ -573,5 +574,101 @@ footer .links .col h4 {
   border-radius: 0.25rem;
   border: 0.0625rem solid var(--color-focus);
   text-wrap: nowrap;
+}
+
+.beacons {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  text-align: center;
+}
+
+.beacon {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.beacon>*:nth-child(1) {
+  flex: 2;
+}
+
+.beacon>*:nth-child(2) {
+  flex: 3;
+}
+
+.beacon>*:nth-child(3) {
+  flex: 2;
+}
+
+.beacon-image {
+  --outline-stroke: 0.125rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.beacon-image img {
+  width: auto;
+  height: 20vmin;
+}
+
+.beacon-image:nth-child(3) {
+  transform: scale(-1, 1);
+}
+
+.beacon-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.beacon-info h3 {
+  font-size: 3rem;
+  color: var(--color-focus);
+  line-height: 1.1;
+}
+
+.beacon-info p {
+  font-size: 1rem;
+  color: var(--color-shade);
+  padding-right: 1rem;
+  text-wrap-style: balance;
+}
+
+@media (max-width: 800px) {
+  .beacon > *:nth-child(3) {
+    display: none;
+  }
+
+  .beacon:nth-child(2) {
+    flex-direction: row-reverse;
+  }
+
+  .beacon-image img {
+    height: 30vmin;
+  }
+}
+
+@media (max-width: 600px) {
+  .beacon {
+    flex-direction: column !important;
+    gap: 2rem;
+  }
+
+  .beacon-info h3 {
+    font-size: 2rem;
+  }
+
+  .beacon-info p {
+    font-size: 0.9rem;
+    padding-right: 0;
+  }
+
+  .beacon-image img {
+    height: 50vmin;
+  }
 }
 

@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://bashbrunch.attaditya.space/preview.png">
 
   <link rel="icon" href="/logo.png" type="image/png" />
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/style.css?v=1.0.0" />
 
   <script src="/script.js"></script>
 </head>
@@ -45,10 +45,14 @@
       </div>
 
       <div class="brunch-avatars">
-        <img src="/assets/brunch1.png" alt="Brunch 1" class="brunch-avatar outlined" onclick="startRain(this.src);" />
-        <img src="/assets/brunch2.png" alt="Brunch 2" class="brunch-avatar outlined" onclick="startRain(this.src);" />
-        <img src="/assets/brunch3.png" alt="Brunch 3" class="brunch-avatar outlined" onclick="startRain(this.src);" />
-        <img src="/assets/brunch4.png" alt="Brunch 4" class="brunch-avatar outlined" onclick="startRain(this.src);" />
+        <img src="/assets/brunch/brunch1.png" alt="Brunch 1" class="brunch-avatar outlined"
+          onclick="startRain(this.src);" />
+        <img src="/assets/brunch/brunch2.png" alt="Brunch 2" class="brunch-avatar outlined"
+          onclick="startRain(this.src);" />
+        <img src="/assets/brunch/brunch3.png" alt="Brunch 3" class="brunch-avatar outlined"
+          onclick="startRain(this.src);" />
+        <img src="/assets/brunch/brunch4.png" alt="Brunch 4" class="brunch-avatar outlined"
+          onclick="startRain(this.src);" />
       </div>
 
       <ul>
@@ -73,10 +77,10 @@
     </div>
 
     <div class="hero-puppets" onclick="mixedRain();">
-      <img src="/assets/brunch1.png" alt="BashBrunch Puppet 1" class="puppet outlined" />
-      <img src="/assets/brunch2.png" alt="BashBrunch Puppet 2" class="puppet outlined" />
-      <img src="/assets/brunch3.png" alt="BashBrunch Puppet 3" class="puppet outlined" />
-      <img src="/assets/brunch4.png" alt="BashBrunch Puppet 4" class="puppet outlined" />
+      <img src="/assets/brunch/brunch1.png" alt="BashBrunch Puppet 1" class="puppet outlined" />
+      <img src="/assets/brunch/brunch2.png" alt="BashBrunch Puppet 2" class="puppet outlined" />
+      <img src="/assets/brunch/brunch3.png" alt="BashBrunch Puppet 3" class="puppet outlined" />
+      <img src="/assets/brunch/brunch4.png" alt="BashBrunch Puppet 4" class="puppet outlined" />
     </div>
 
     <p>
@@ -93,6 +97,68 @@
         <input onclick="this.select(); copyInstallCommand()"
           value="curl -sSL https://bashbrunch.attaditya.space/install | bash">
         <button id="copy-install-command" onclick="copyInstallCommand()">Copy</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="beacons" class="section">
+    <h2>Beacons</h2>
+    <div class="beacons">
+      <div class="beacon">
+        <div class="beacon-image">
+          <img src="/assets/beacons/board.png" alt="Brunch Board 5000 MAX" class="outlined">
+        </div>
+
+        <div class="beacon-info">
+          <h3>Anything</h3>
+
+          <p>
+            Written in pure Bash, BashBrunch is super lightweight and compatible with almost any system that supports
+            Bash. Even the little ones.
+          </p>
+        </div>
+
+        <div class="beacon-image">
+          <img src="/assets/beacons/board.png" alt="Brunch Board 5000 MAX" class="outlined">
+        </div>
+      </div>
+
+      <div class="beacon">
+        <div class="beacon-image">
+          <img src="/assets/beacons/laptop.png" alt="BrunchOS X Pro" class="outlined">
+        </div>
+
+        <div class="beacon-info">
+          <h3>Anywhere</h3>
+
+          <p>
+            With help of the Remote System, BashBrunch can be executed on one device, while using AI from another
+            device, and accepting inputs from a totally different device.
+          </p>
+        </div>
+
+        <div class="beacon-image">
+          <img src="/assets/beacons/laptop.png" alt="BrunchOS X Pro" class="outlined">
+        </div>
+      </div>
+
+      <div class="beacon">
+        <div class="beacon-image">
+          <img src="/assets/beacons/thing.png" alt="The Thing Held by Duct Tapes" class="outlined">
+        </div>
+
+        <div class="beacon-info">
+          <h3>Anyways</h3>
+
+          <p>
+            Designed to be super-extensible, BashBrunch can be customized to work with any AI provider, any AI model,
+            and any extensions that can be run using Bash.
+          </p>
+        </div>
+
+        <div class="beacon-image">
+          <img src="/assets/beacons/thing.png" alt="The Thing Held by Duct Tapes" class="outlined">
+        </div>
       </div>
     </div>
   </section>
