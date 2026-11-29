@@ -200,13 +200,21 @@ button:active {
   transition: transform 0.2s;
 }
 
+.card-image {
+  --outline-stroke: 0.125rem;
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  margin-bottom: 2rem;
+}
+
 .card:hover {
   transform: translateY(-0.3125rem);
 }
 
 .card h3 {
   color: var(--color-focus);
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 footer {
