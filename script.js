@@ -70,10 +70,10 @@ function startRain(imageUrl) {
 
 function mixedRain() {
   const images = [
-    '/assets/brunch1.png',
-    '/assets/brunch2.png',
-    '/assets/brunch3.png',
-    '/assets/brunch4.png'
+    '/assets/brunch/brunch1.png',
+    '/assets/brunch/brunch2.png',
+    '/assets/brunch/brunch3.png',
+    '/assets/brunch/brunch4.png'
   ];
 
   for (const image of images) {

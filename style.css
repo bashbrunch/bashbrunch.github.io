@@ -15,6 +15,7 @@
   font-family: "JetBrains Mono", monospace;
   cursor: default;
   scroll-behavior: smooth;
+  background-color: transparent;
 }
 
 html {
@@ -26,6 +27,8 @@ body {
   color: var(--color-shade);
   line-height: 1.6;
   overflow-x: hidden;
+  height: 100%;
+  position: relative;
 }
 
 nav {
@@ -85,6 +88,7 @@ nav {
   align-items: center;
   gap: 1rem;
   position: relative;
+  z-index: 2;
 }
 
 .hero p {
@@ -102,6 +106,8 @@ nav {
 }
 
 .section {
+  position: relative;
+  z-index: 2;
   max-width: 75rem;
   margin: 0 auto;
   padding: 2rem;
@@ -109,6 +115,7 @@ nav {
   flex-direction: column;
   align-items: stretch;
   gap: 0.5rem;
+  border-top: 0.25rem dashed hsl(from var(--color-focus) h s l / 0.25);
 }
 
 .features {
@@ -203,6 +210,8 @@ button:active {
 }
 
 footer {
+  position: relative;
+  z-index: 2;
   text-align: center;
   padding: 2rem;
   font-size: 0.9rem;
@@ -579,8 +588,9 @@ footer .links .col h4 {
 .beacons {
   display: flex;
   flex-direction: column;
-  gap: 4rem;
+  gap: 6rem;
   text-align: center;
+  padding: 6rem 0;
 }
 
 .beacon {
@@ -639,7 +649,7 @@ footer .links .col h4 {
 }
 
 @media (max-width: 800px) {
-  .beacon > *:nth-child(3) {
+  .beacon>*:nth-child(3) {
     display: none;
   }
 
@@ -669,6 +679,31 @@ footer .links .col h4 {
 
   .beacon-image img {
     height: 50vmin;
+  }
+}
+
+.super-border {
+  position: absolute;
+  opacity: 0.25;
+  top: 0;
+  height: 100%;
+  left: 8rem;
+  right: 8rem;
+  pointer-events: none;
+  z-index: 1;
+  border: 0.25rem var(--color-focus);
+  border-style: dashed;
+  border-top: none;
+  border-bottom: none;
+}
+
+@media (min-width: 1200px) {
+  body {
+    background-image: linear-gradient(90deg,
+      hsl(from var(--color-focus) h s l / 0.35),
+      transparent 6rem,
+      transparent calc(100% - 6rem),
+      hsl(from var(--color-focus) h s l / 0.35));
   }
 }
 
