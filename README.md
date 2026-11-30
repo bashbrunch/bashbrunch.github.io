@@ -8,11 +8,7 @@ The official landing page for [BashBrunch](https://bashbrunch.attaditya.space/),
 
 The landing page is built with plain HTML and CSS, with no framework or build step required.
 
-Open `index.html` in a browser or serve the directory using any static file server.
-
-## Deployment
-
-Deploy the HTML file and `web/` directory to any static hosting provider. Ensure the asset paths remain valid.
+Serve the directory using any static file server.
 
 ## License
 
